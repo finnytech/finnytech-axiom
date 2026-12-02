@@ -1,0 +1,8 @@
+.env
+*.log
+*.pt
+*.diff
+__pycache__/
+.cache/
+checkpoints/
+opencode.json

@@ -1,0 +1,7 @@
+torch>=2.5.0
+triton>=3.0.0
+transformers>=4.45.0
+huggingface_hub>=0.26.0
+datasets>=3.0.0
+wandb>=0.18.0
+numpy>=1.26.0

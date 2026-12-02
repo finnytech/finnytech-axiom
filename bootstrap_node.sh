@@ -1,0 +1,2 @@
+#!/usr/bin/env bash
+set -euo pipefail; export HF_HOME=/root/.cache/hf TORCH_HOME=/root/.cache/torch TRANSFORMERS_CACHE=/root/.cache/transformers MODEL_NAME="${MODEL_NAME:-Qwen/Qwen2.5-0.5B}" DATA_PATH="${DATA_PATH:-/workspace/axiom/data/processed/axiom_prose_knowledge.jsonl}" && python -m pip install -q --upgrade transformers datasets accelerate huggingface_hub rclone torch && (command -v rclone >/dev/null 2>&1 || (curl -s https://rclone.org/install.sh | bash)) && python /workspace/axiom/src/train/universal_relay_trainer.py
